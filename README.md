@@ -3,7 +3,6 @@
   <img src="https://github.com/user-attachments/assets/65c21bb2-ec65-4c45-9236-1d401d3e13e2" width="230">
   <img src="https://github.com/user-attachments/assets/0009d469-8c0c-4eb6-bd76-5443a2c65871" width="230">
   <img src="https://github.com/user-attachments/assets/40e6da59-370d-4758-93b6-c31a1f20f742" width="230">
-  
-    <img src="https://github.com/user-attachments/assets/49d0088a-a098-4ea8-b2a4-32bd69239e06" width="230">
+    <img src="https://github.com/user-attachments/assets/e409d134-2bbf-4097-b47b-16d44615c6e5" width="230">
   <img src="https://github.com/user-attachments/assets/899a0ca8-f7e4-456a-ac36-c10ea0bd4058" width="230">
 </p>
